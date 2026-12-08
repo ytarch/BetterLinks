@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+myenv/
+betterlinks/
+__pycache__/
+*.py[cod]
+*.log
+.vscode/
